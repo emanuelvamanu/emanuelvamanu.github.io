@@ -117,7 +117,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 
 footer p{margin:0}
 
 .impact.spec tbody th{width:auto;min-width:6.4em;padding-right:22px}
-.spec td:last-child{width:100%;text-align:left}
+.impact.spec tbody td:last-child{width:100%;text-align:left}
 .tight{padding-block:36px 30px}
 .years{display:flex;flex-wrap:wrap;gap:6px 18px}
 .years a{padding:6px 0}
