@@ -116,21 +116,31 @@ footer a{color:#fff;margin-right:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
 footer p{margin:0}
 
-.impact.spec tbody th{width:7.6em}
-.spec th:last-child,.spec td:last-child{width:auto;text-align:left}
+.impact.spec tbody th{width:auto;min-width:6.4em;padding-right:22px}
+.spec td:last-child{width:100%;text-align:left}
 .tight{padding-block:36px 30px}
 .years{display:flex;flex-wrap:wrap;gap:6px 18px}
 .years a{padding:6px 0}
 .yr{padding-block:40px}
 .yr .pubs{margin-top:0}
 
+.book.solo{border:0;padding-block:0;grid-template-columns:300px minmax(0,1fr)}
+.solo .lead{font-size:1.2rem;line-height:1.5}
+.toc{columns:2;column-gap:44px;padding-left:1.3em;margin:0}
+.toc li{break-inside:avoid;margin-bottom:10px}
+.cols{display:grid;gap:30px}
+
 @media(max-width:820px){
+ .book.solo{grid-template-columns:160px minmax(0,1fr)}
+ .toc{columns:1}
  .intro{grid-template-columns:minmax(0,1fr) 32%;gap:24px;align-items:start}
  .shelf{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
  .two,.side,.vids{grid-template-columns:minmax(0,1fr)}
  .book{grid-template-columns:120px minmax(0,1fr);gap:18px 20px}
 }
 @media(max-width:560px){
+ .book.solo{grid-template-columns:minmax(0,1fr)}
+ .solo>img{width:190px}
  .scene{background:#02103a;padding-top:0;display:block}
  .scene::before{content:"";display:block;aspect-ratio:1;margin-bottom:28px;background:url(img/gis1-colon.webp) 80% 50%/cover}
  .impact tbody th{width:7.6em}
