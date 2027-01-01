@@ -43,7 +43,7 @@ img{max-width:100%;height:auto;display:block}
 .btn.line:hover{background:#ffffff1f}
 
 /* Full-width simulator scenes */
-.scene{background:#02103a url(img/gis1-colon.jpg) 50% 50%/cover;color:#fff;min-height:min(56vw,680px);display:grid;align-items:center}
+.scene{background:#02103a url(img/gis1-colon.webp) 50% 50%/cover;color:#fff;min-height:min(56vw,680px);display:grid;align-items:center}
 .scene .wrap>div{max-width:480px}
 .scene p{font-size:1.15rem}
 .scene .credit{font-size:.95rem;margin:26px 0 0;color:#dbe5ff}
@@ -116,6 +116,14 @@ footer a{color:#fff;margin-right:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
 footer p{margin:0}
 
+.impact.spec tbody th{width:7.6em}
+.spec th:last-child,.spec td:last-child{width:auto;text-align:left}
+.tight{padding-block:36px 30px}
+.years{display:flex;flex-wrap:wrap;gap:6px 18px}
+.years a{padding:6px 0}
+.yr{padding-block:40px}
+.yr .pubs{margin-top:0}
+
 @media(max-width:820px){
  .intro{grid-template-columns:minmax(0,1fr) 32%;gap:24px;align-items:start}
  .shelf{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
@@ -124,7 +132,7 @@ footer p{margin:0}
 }
 @media(max-width:560px){
  .scene{background:#02103a;padding-top:0;display:block}
- .scene::before{content:"";display:block;aspect-ratio:1;margin-bottom:28px;background:url(img/gis1-colon.jpg) 80% 50%/cover}
+ .scene::before{content:"";display:block;aspect-ratio:1;margin-bottom:28px;background:url(img/gis1-colon.webp) 80% 50%/cover}
  .impact tbody th{width:7.6em}
  .impact th:last-child,.impact td:last-child{width:4.4em}
  body{font-size:17px}
